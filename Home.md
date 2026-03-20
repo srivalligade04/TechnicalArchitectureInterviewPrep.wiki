@@ -61,7 +61,7 @@ The goal isn't to memorize answers. It's to build enough of a mental model that 
 | [[Data Architecture]](Data-Architecture) | SQL vs NoSQL, sharding, caching, replication, OLAP, CDC |
 | [[APIs and Integration]](APIs-and-Integration) | REST, gRPC, GraphQL, event-driven, service mesh, rate limiting |
 | [[Security Architecture]](Security-Architecture) | Zero trust, OAuth/OIDC, secrets management, threat modeling |
-| [[Reliability and Ops](](Reliability-and-Ops) | SLOs, observability, chaos engineering, disaster recovery |
+| [[Reliability and Ops]](Reliability-and-Ops) | SLOs, observability, chaos engineering, disaster recovery |
 | [[Cloud and Infrastructure]](Cloud-and-Infrastructure) | Kubernetes, serverless, IaC, GitOps, multi-region, cost |
 
 ---
