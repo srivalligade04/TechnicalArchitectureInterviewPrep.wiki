@@ -56,13 +56,13 @@ The goal isn't to memorize answers. It's to build enough of a mental model that 
 
 | Topic | What it covers |
 |---|---|
-| [[System Design](https://claude.ai/chat/System-Design)](System-Design) | Scalability, CAP theorem, estimation, load balancing, async vs sync |
-| [[Design Patterns](https://claude.ai/chat/Design-Patterns)](Design-Patterns) | SOLID, DDD, CQRS, Saga, Event Sourcing, Hexagonal architecture |
-| [[Data Architecture](https://claude.ai/chat/Data-Architecture)](Data-Architecture) | SQL vs NoSQL, sharding, caching, replication, OLAP, CDC |
-| [[APIs and Integration](https://claude.ai/chat/APIs-and-Integration)](APIs-and-Integration) | REST, gRPC, GraphQL, event-driven, service mesh, rate limiting |
-| [[Security Architecture](https://claude.ai/chat/Security-Architecture)](Security-Architecture) | Zero trust, OAuth/OIDC, secrets management, threat modeling |
-| [[Reliability and Ops](https://claude.ai/chat/Reliability-and-Ops)](Reliability-and-Ops) | SLOs, observability, chaos engineering, disaster recovery |
-| [[Cloud and Infrastructure](https://claude.ai/chat/Cloud-and-Infrastructure)](Cloud-and-Infrastructure) | Kubernetes, serverless, IaC, GitOps, multi-region, cost |
+| [[System Design]](System-Design) | Scalability, CAP theorem, estimation, load balancing, async vs sync |
+| [[Design Patterns]](Design-Patterns) | SOLID, DDD, CQRS, Saga, Event Sourcing, Hexagonal architecture |
+| [[Data Architecture]](Data-Architecture) | SQL vs NoSQL, sharding, caching, replication, OLAP, CDC |
+| [[APIs and Integration]](APIs-and-Integration) | REST, gRPC, GraphQL, event-driven, service mesh, rate limiting |
+| [[Security Architecture]](Security-Architecture) | Zero trust, OAuth/OIDC, secrets management, threat modeling |
+| [[Reliability and Ops](](Reliability-and-Ops) | SLOs, observability, chaos engineering, disaster recovery |
+| [[Cloud and Infrastructure]](Cloud-and-Infrastructure) | Kubernetes, serverless, IaC, GitOps, multi-region, cost |
 
 ---
 
