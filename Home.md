@@ -2,6 +2,8 @@
 <blockquote>
 <p>Personal study notes for technical architecture interviews — organized by topic, written in my own words.</p>
 </blockquote>
+<img width="1440" height="890" alt="image" src="https://github.com/user-attachments/assets/468b7fcd-db3d-46ee-acd3-7263cb6536dc" />
+
 <hr>
 <h2>What this wiki covers</h2>
 <p>This is my running reference for architecture interview preparation. Each page goes deep on one topic area — the core concepts, the tradeoffs that actually matter, and the questions I've encountered or expect to encounter.</p>
