@@ -27,8 +27,6 @@ Horizontal scaling means more machines. This is where the real scalability lives
 
 The practical implication: design services to be as stateless as possible. Push state to dedicated layers (database, cache, session store) rather than keeping it in application memory.
 
-**Amdahl's Law** is worth knowing here. If 10% of your workload is inherently serial and can't be parallelized, you can never get more than 10× speedup no matter how many machines you add. This is why identifying the serial bottleneck is the most important part of any scaling exercise.
-
 ---
 
 ### The CAP theorem
